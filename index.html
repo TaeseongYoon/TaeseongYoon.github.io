@@ -9,17 +9,21 @@
 <meta content="website" property="og:type"/>
 <meta content="Taeseong Yoon — KAIST" property="og:title"/>
 <meta content="Ph.D. candidate at KAIST researching uncertainty quantification for deep learning." property="og:description"/>
+<meta content="https://taeseongyoon.github.io/" property="og:url"/>
+<meta content="https://taeseongyoon.github.io/assets/KakaoTalk_20260701_191512705.jpg" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4a9e'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3ETY%3C/text%3E%3C/svg%3E" rel="icon"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet"/>
-<link href="style.css?v=20261119d" rel="stylesheet"/>
+<link href="style.css?v=20261126b" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
 <nav aria-label="Primary" class="nav">
 <a class="brand" href="#home">Taeseong Yoon</a>
-<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle"><span></span><span></span><span></span></button>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle"><span></span><span></span><span></span></button>
 <ul class="nav-links" id="nav-links">
 <li><a class="active" href="#home">About</a></li>
 <li><a href="#research">Research</a></li>
@@ -65,17 +69,24 @@ I am a Ph.D. candidate at <a href="https://kaist.ac.kr">KAIST</a>, advised by
 Professor <a href="https://eds.kaist.ac.kr/">Heeyoung Kim</a> in the
 <a href="https://eds.kaist.ac.kr/">Engineering Data Science Lab</a>.
 My research focuses on <strong>uncertainty quantification (UQ) for deep learning</strong>,
-with an emphasis on scalable and theoretically grounded methods for reliable prediction,
-including <em>evidential deep learning</em>, <em>efficient Bayesian deep learning</em>,
-<em>conformal prediction</em>, and <em>out-of-distribution detection</em>.
-I am also interested in <strong>statistical machine learning for structured and industrial data</strong>,
-including <em>time-series analysis</em>, <em>tabular foundation models</em>,
-<em>causal inference</em>, and <em>robust learning under distribution shift</em>.
+with an emphasis on scalable and theoretically grounded methods for reliable prediction.
+I am also interested in <strong>statistical machine learning for structured and industrial data</strong>.
 </p>
 <p>
 My current work focuses on <strong>post-hoc UQ for foundation models</strong> and, more broadly,
 on <strong>UQ for agentic AI systems</strong>.
 </p>
+<div class="interests">
+<h2 class="interests-title">Interests</h2>
+<ul>
+<li>Uncertainty quantification</li>
+<li>Evidential &amp; Bayesian deep learning</li>
+<li>Conformal prediction</li>
+<li>UQ for foundation models &amp; agentic AI</li>
+<li>Tabular foundation models</li>
+<li>Time-series anomaly detection</li>
+</ul>
+</div>
 <p class="open-to">Open to research discussions and collaborations. Feel free to reach out.</p>
 <div class="cv-cta">
 <a class="cv-btn" href="#publications">
@@ -102,10 +113,10 @@ Curriculum Vitae
 </div>
 <ul class="ri-papers">
 <li><a href="#modex">Courtroom Analogy</a><span>ICML 2026</span></li>
-<li><a href="#f-edl">Flexible EDL</a><span>NeurIPS 2025</span></li>
-<li><a href="#daedl">Density Aware EDL</a><span>ICML 2024</span></li>
-<li><a href="#bedi">Separating Prediction from Epistemic Uncertainty</a><span>Under review</span></li>
-<li><a href="#global-local">Bayesian Global–Local Adaptation</a><span>Ongoing</span></li>
+<li><a href="#f-edl">Flexible Evidential Deep Learning</a><span>NeurIPS 2025</span></li>
+<li><a href="#daedl">Density Aware Evidential Deep Learning</a><span>ICML 2024</span></li>
+<li><a href="#bedi">Bayesian Evidential Dispersion Inference</a><span class="st">Under review, ICLR 2027</span></li>
+<li><a href="#global-local">Bayesian Global–Local Adaptation</a><span class="st">Ongoing</span></li>
 </ul>
 </div>
 <div class="ri-row">
@@ -124,8 +135,8 @@ Curriculum Vitae
 <p>Causal effect estimation with continuous treatments, and learning under class imbalance, incomplete data, and limited supervision.</p>
 </div>
 <ul class="ri-papers">
-<li><a href="#strong-views">Strong Views, Weak Views</a><span>Under review</span></li>
-<li><a href="#raven">Causal Role-Aware Variable Selection</a><span>Ongoing</span></li>
+<li><a href="#strong-views">Weak-View Classifier</a><span class="st">Under review</span></li>
+<li><a href="#raven">Role-Aware Variable Selection Network</a><span class="st">Ongoing</span></li>
 </ul>
 </div>
 </div>
@@ -360,7 +371,7 @@ Curriculum Vitae
 <div class="cv-group">
 <h3 class="cv-group-title">Academic service</h3>
 <ul class="cv-list">
-<li><time>Conference</time><span>Reviewer: NeurIPS 2025–2026 (<strong>Top Reviewer</strong>, 2026), ICML 2026 (<strong>Gold Reviewer</strong>)</span></li>
+<li><time>Conference</time><span>Reviewer: NeurIPS 2025–2026 (<strong>Top Reviewer</strong>, 2026), ICML 2026–2027 (<strong>Gold Reviewer</strong>, 2026), CVPR 2027</span></li>
 <li><time>Journal</time><span>Reviewer: TMLR, IISE Transactions, Computers &amp; Industrial Engineering, Medical Image Analysis</span></li>
 </ul>
 </div>
@@ -417,7 +428,7 @@ const obs = new IntersectionObserver(entries => {
       navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
     }
   });
-}, { threshold: 0.2 });
+}, { rootMargin: '-40% 0px -55% 0px' });
 sections.forEach(s => obs.observe(s));
 </script>
 </body>

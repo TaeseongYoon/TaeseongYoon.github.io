@@ -1,4 +1,4 @@
-/* Taeseong Yoon — academic homepage, November 2026 */
+/* Taeseong Yoon — academic homepage, November 2026 (rev. 2026-11-26) */
 
 :root {
   --bg: #fbfbfa;
@@ -250,7 +250,14 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) 88px; }
 .news-more summary:hover { color: var(--accent); }
 .ri-papers { list-style: none; padding-top: 2px; font-size: .86rem; line-height: 1.45; }
 .ri-papers li { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 4px 0; }
-.ri-papers span { flex: 0 0 auto; color: var(--muted); font-size: .76rem; white-space: nowrap; }
+.ri-papers span { flex: 0 0 auto; color: var(--ink-2); font-size: .76rem; font-weight: 500; white-space: nowrap; }
+.ri-papers span.st { color: var(--muted); font-style: italic; font-weight: 400; }
+
+/* ---------- Interests (hero, under bio) ---------- */
+.interests { display: flex; flex-direction: column; gap: 7px; margin: 18px 0 16px; }
+.interests-title { color: var(--muted); font-family: var(--sans); font-size: .68rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
+.interests ul { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; }
+.interests li { padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-2); font-size: .76rem; line-height: 1.6; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
