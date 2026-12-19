@@ -1,28 +1,22 @@
-# Taeseong Yoon — Academic Homepage
+# Taeseong Yoon
 
-Upload the following items to the root of `TaeseongYoon.github.io`:
+Static academic homepage for [taeseongyoon.github.io](https://taeseongyoon.github.io/). No dependencies or build step.
 
-```text
-index.html
-cv.html
-cv.pdf
-style.css
-assets/
-  KakaoTalk_20260701_191512705.jpg
-```
+## Preview and deployment
 
-The photo path in `index.html` is:
+Open `index.html` locally. For GitHub Pages, put the files from this directory at the root of the existing repository. Keep the entire `assets/` directory and its filenames intact.
 
-```html
-<img src="assets/KakaoTalk_20260701_191512705.jpg" ...>
-```
+- `index.html` contains the profile, news, research, publications, talks and background.
+- `cv.html` and `cv.pdf` provide the web and printable CV.
+- `style.css` contains the responsive and A4 print layouts.
+- `assets/` contains the portrait, mark, decorative illustrations and navigation script.
 
-The filename and capitalization must match exactly on GitHub Pages. This package already includes the image in the correct location.
+## Maintenance
 
-After uploading, wait briefly for GitHub Pages to rebuild and then hard-refresh the page (`Ctrl+F5`). The stylesheet URL has a version query to reduce stale-cache issues.
+Keep each paper’s `id` stable so existing links still work. Update the matching publication in `cv.html` and check the starting numbers of the following ordered lists. Publication summaries and earlier news use the native HTML details element.
 
-## Updating the CV
+To refresh the PDF, open `cv.html` in Chrome and print to PDF at 100% scale on A4 with default margins. Turn off browser headers and footers. Save the result as `cv.pdf` in this directory.
 
-`cv.pdf` is generated from `cv.html`, so regenerate it whenever `cv.html` changes: open `cv.html` in Chrome,
-press `Ctrl+P`, choose "Save as PDF" (A4, default margins, headers and footers off), and save it as `cv.pdf`.
-The print stylesheet in `style.css` handles the layout.
+After editing the shared stylesheet, change the version in its URL in both HTML files.
+
+The publication venue, its links and its inline citation share a color with the corresponding research direction. Add data-topic="uq" or data-topic="systems" to the article when including a new paper. The palette is defined at the top of the stylesheet.
