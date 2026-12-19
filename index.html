@@ -15,8 +15,8 @@
   <meta name="twitter:card" content="summary">
   <link rel="canonical" href="https://taeseongyoon.github.io/">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261218-color">
-  <script src="assets/navigation.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261219">
+  <script src="assets/navigation.js?v=20261219" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -27,8 +27,8 @@
     <ul id="nav-links" class="nav-links">
       <li><a href="#home">About</a></li>
       <li><a href="#news">News</a></li>
+      <li class="nav-papers"><a href="#publications">Publications</a></li>
       <li><a href="#research">Research</a></li>
-      <li><a href="#publications">Publications</a></li>
       <li><a href="#talks">Talks</a></li>
       <li><a class="nav-cv" href="cv.html">CV <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a></li>
     </ul>
@@ -55,8 +55,8 @@
       </div>
     </div>
     <picture class="ribbon" aria-hidden="true">
-      <source media="(max-width: 620px)" srcset="assets/uncertainty-mobile.svg">
-      <img src="assets/uncertainty.svg" alt="" width="1040" height="124">
+      <source media="(max-width: 620px)" srcset="assets/uncertainty-mobile.svg?v=20261219" width="862" height="158" data-fallback="assets/uncertainty-mobile.png">
+      <img src="assets/uncertainty.svg?v=20261219" data-fallback="assets/uncertainty.png" alt="" width="1040" height="124">
     </picture>
   </section>
 
@@ -64,7 +64,7 @@
     <h2>News</h2>
     <div>
       <ul class="news-list">
-        <li><time datetime="2026-12">Dec 2026</time><p>Our paper on <a href="#bedi">separating prediction from epistemic uncertainty</a> was accepted at <strong>ICLR 2027</strong>.</p></li>
+        <li><time datetime="2026-12">Dec 2026</time><p>Our paper on <a href="#bedi">separating prediction from epistemic uncertainty</a> was accepted at <strong class="news-venue">ICLR 2027</strong>.</p></li>
         <li><time datetime="2026-11">Nov 2026</time><p>Named a <strong class="honor">Top Reviewer</strong> for NeurIPS 2026.</p></li>
         <li><time datetime="2026-09">Sep 2026</time><p>Our <a href="#gt-pssm" data-topic="systems">GT-PSSM</a> preprint is available on <a data-topic="systems" href="https://arxiv.org/abs/2609.34161">arXiv</a>.</p></li>
       </ul>
@@ -89,24 +89,6 @@
     </div>
   </section>
 
-  <section class="split" id="research">
-    <h2>Research</h2>
-    <div class="directions">
-      <article data-topic="uq">
-        <h3>Uncertainty quantification</h3>
-        <p>A classifier can be just as confident about an unfamiliar input as it is about a familiar one. What evidence supports that confidence?</p>
-        <p>My work on evidential deep learning explores how to quantify uncertainty in a single forward pass. I’ve studied how to use the density of nearby training examples <a class="paper-ref" href="#daedl" title="Uncertainty Estimation by Density Aware Evidential Deep Learning" aria-label="ICML 2024 — Uncertainty Estimation by Density Aware Evidential Deep Learning">[ICML 2024]</a> and how to represent uncertainty with more flexible distributions over class probabilities <a class="paper-ref" href="#f-edl" title="Uncertainty Estimation by Flexible Evidential Deep Learning" aria-label="NeurIPS 2025 — Uncertainty Estimation by Flexible Evidential Deep Learning">[NeurIPS 2025]</a>.</p>
-        <p>More recently, I’ve examined how evidence for competing classes shapes a prediction <a class="paper-ref" href="#modex" title="Courtroom Analogy: New Perspective on Uncertainty-Aware Classification" aria-label="ICML 2026 — Courtroom Analogy: New Perspective on Uncertainty-Aware Classification">[ICML 2026]</a> and how Bayesian inference can separate class prediction from uncertainty due to gaps in a model’s knowledge <a class="paper-ref" href="#bedi" title="Separating Prediction from Epistemic Uncertainty in Evidential Deep Learning" aria-label="ICLR 2027 — Separating Prediction from Epistemic Uncertainty in Evidential Deep Learning">[ICLR 2027]</a>.</p>
-        <p>My current research focuses on <strong>uncertainty quantification for foundation models</strong>.</p>
-      </article>
-      <article data-topic="systems">
-        <h3>Statistical learning for industrial systems</h3>
-        <p>In manufacturing, a change in operating conditions can look like a fault. To detect anomalies in multivariate time series, I model how sensors interact across production stages <a class="paper-ref" href="#multi-graph" title="Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes" aria-label="IEEE TASE 2026 — Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes">[IEEE TASE 2026]</a> and how their readings evolve together over time <a class="paper-ref" href="#gt-pssm" title="GT-PSSM: Unified Probabilistic Framework for Stochastic Dynamics Modeling and Dependency Learning in Multivariate Time Series Anomaly Detection" aria-label="CIKM 2026 — GT-PSSM: Unified Probabilistic Framework for Stochastic Dynamics Modeling and Dependency Learning in Multivariate Time Series Anomaly Detection">[CIKM 2026]</a>.</p>
-        <p>I also study how to learn from scarce or imbalanced labels and how to estimate the effects of interventions, such as changing a process setting. A longer-term goal is to develop foundation models for tabular and time-series data that can support these tasks across industrial settings.</p>
-      </article>
-    </div>
-  </section>
-
   <section class="publications" id="publications">
     <div class="section-heading">
       <h2>Publications</h2>
@@ -115,25 +97,24 @@
     <article class="paper" id="bedi" data-topic="uq">
       <div class="venue"><span>ICLR</span> <time>2027</time></div>
       <div>
-        <h3>Separating Prediction from Epistemic Uncertainty in Evidential Deep Learning</h3>
+        <h3 id="bedi-title">Separating Prediction from Epistemic Uncertainty in Evidential Deep Learning</h3>
         <p class="authors"><strong>Taeseong Yoon</strong>, Seungjun Choi, Heeyoung Kim</p>
         <div class="tools">
           <details class="summary">
-            <summary>Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <summary id="bedi-summary" aria-labelledby="bedi-summary bedi-title">Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
             <div class="paper-note"><p>We use Bayesian inference to estimate how much uncertainty comes from limited knowledge, separately from the model’s class prediction.</p><p class="citation">International Conference on Learning Representations (ICLR 2027), accepted</p></div>
           </details>
-          
         </div>
       </div>
     </article>
     <article class="paper" id="modex" data-topic="uq">
       <div class="venue"><span>ICML</span> <time>2026</time></div>
       <div>
-        <h3><a href="https://proceedings.mlr.press/v306/yoon26c.html">Courtroom Analogy: New Perspective on Uncertainty-Aware Classification</a></h3>
+        <h3 id="modex-title"><a href="https://proceedings.mlr.press/v306/yoon26c.html">Courtroom Analogy: New Perspective on Uncertainty-Aware Classification</a></h3>
         <p class="authors"><strong>Taeseong Yoon</strong>, Heeyoung Kim</p>
         <div class="tools">
           <details class="summary">
-            <summary>Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <summary id="modex-summary" aria-labelledby="modex-summary modex-title">Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
             <div class="paper-note"><p>We model classification as a debate among advocates for different classes. The analogy makes it possible to examine how each class contributes to the final prediction and its uncertainty.</p><p class="citation">Proceedings of the 43rd International Conference on Machine Learning (ICML), PMLR 306, 2026</p></div>
           </details>
           <a href="https://proceedings.mlr.press/v306/yoon26c.html">PMLR <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://arxiv.org/abs/2605.25616">arXiv <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://github.com/TaeseongYoon/MoDEX">Code <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
@@ -143,11 +124,11 @@
     <article class="paper" id="gt-pssm" data-topic="systems">
       <div class="venue"><span>CIKM</span> <time>2026</time></div>
       <div>
-        <h3><a href="https://doi.org/10.1145/3799682.3840775">GT-PSSM: Unified Probabilistic Framework for Stochastic Dynamics Modeling and Dependency Learning in Multivariate Time Series Anomaly Detection</a></h3>
+        <h3 id="gt-pssm-title"><a href="https://doi.org/10.1145/3799682.3840775">GT-PSSM: Unified Probabilistic Framework for Stochastic Dynamics Modeling and Dependency Learning in Multivariate Time Series Anomaly Detection</a></h3>
         <p class="authors">Wonmo Koo, Jaeyeong Lee, <strong>Taeseong Yoon</strong>, Heeyoung Kim</p>
         <div class="tools">
           <details class="summary">
-            <summary>Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <summary id="gt-pssm-summary" aria-labelledby="gt-pssm-summary gt-pssm-title">Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
             <div class="paper-note"><p>We combine a graph transformer with a probabilistic state-space model to detect unusual patterns across sensors and over time.</p><p class="citation">35th ACM International Conference on Information and Knowledge Management (CIKM), Rome, Italy, 2026</p></div>
           </details>
           <a href="https://doi.org/10.1145/3799682.3840775">ACM DL <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a data-topic="systems" href="https://arxiv.org/abs/2609.34161">arXiv <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
@@ -157,11 +138,11 @@
     <article class="paper" id="multi-graph" data-topic="systems">
       <div class="venue"><span>IEEE TASE</span> <time>2026</time></div>
       <div>
-        <h3><a href="https://ieeexplore.ieee.org/document/11614900/">Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes</a></h3>
+        <h3 id="multi-graph-title"><a href="https://ieeexplore.ieee.org/document/11614900/">Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes</a></h3>
         <p class="authors">Jaeyeong Lee*, <strong>Taeseong Yoon*</strong>, Wonmo Koo, Heeyoung Kim</p>
         <div class="tools">
           <details class="summary">
-            <summary>Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <summary id="multi-graph-summary" aria-labelledby="multi-graph-summary multi-graph-title">Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
             <div class="paper-note"><p>We use knowledge of how a manufacturing process is organized to learn relationships between sensors within and across production stages.</p><p class="citation">IEEE Transactions on Automation Science and Engineering, 2026</p></div>
           </details>
           <a href="https://ieeexplore.ieee.org/document/11614900/">IEEE Xplore <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://arxiv.org/abs/2607.15799">arXiv <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
@@ -171,11 +152,11 @@
     <article class="paper" id="f-edl" data-topic="uq">
       <div class="venue"><span>NeurIPS</span> <time>2025</time></div>
       <div>
-        <h3><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/abf0ea3ae33d1a931483e327ff8d94f8-Abstract-Conference.html">Uncertainty Estimation by Flexible Evidential Deep Learning</a></h3>
+        <h3 id="f-edl-title"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/abf0ea3ae33d1a931483e327ff8d94f8-Abstract-Conference.html">Uncertainty Estimation by Flexible Evidential Deep Learning</a></h3>
         <p class="authors"><strong>Taeseong Yoon</strong>, Heeyoung Kim</p>
         <div class="tools">
           <details class="summary">
-            <summary>Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <summary id="f-edl-summary" aria-labelledby="f-edl-summary f-edl-title">Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
             <div class="paper-note"><p>We use a flexible Dirichlet distribution to capture a wider range of uncertainty patterns over class probabilities in a single forward pass.</p><p class="citation">Advances in Neural Information Processing Systems 38 (NeurIPS), 2025</p></div>
           </details>
           <a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/abf0ea3ae33d1a931483e327ff8d94f8-Abstract-Conference.html">Proceedings <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://arxiv.org/abs/2510.18322">arXiv <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://github.com/TaeseongYoon/F-EDL">Code <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
@@ -185,11 +166,11 @@
     <article class="paper" id="daedl" data-topic="uq">
       <div class="venue"><span>ICML</span> <time>2024</time></div>
       <div>
-        <h3><a href="https://proceedings.mlr.press/v235/yoon24a.html">Uncertainty Estimation by Density Aware Evidential Deep Learning</a></h3>
+        <h3 id="daedl-title"><a href="https://proceedings.mlr.press/v235/yoon24a.html">Uncertainty Estimation by Density Aware Evidential Deep Learning</a></h3>
         <p class="authors"><strong>Taeseong Yoon</strong>, Heeyoung Kim</p>
         <div class="tools">
           <details class="summary">
-            <summary>Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <summary id="daedl-summary" aria-labelledby="daedl-summary daedl-title">Summary <svg class="icon icon-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
             <div class="paper-note"><p>We use the density of nearby training examples in feature space to adjust uncertainty estimates and flag unfamiliar inputs.</p><p class="citation">Proceedings of the 41st International Conference on Machine Learning (ICML), PMLR 235, 2024</p></div>
           </details>
           <a href="https://proceedings.mlr.press/v235/yoon24a.html">PMLR <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://arxiv.org/abs/2409.08754">arXiv <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://github.com/TaeseongYoon/DAEDL">Code <svg class="icon icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
@@ -221,6 +202,24 @@
         </div>
       </article>
     </details>
+  </section>
+
+  <section class="split" id="research">
+    <h2>Research</h2>
+    <div class="directions">
+      <article data-topic="uq">
+        <h3>Uncertainty quantification</h3>
+        <p>A classifier can be just as confident about an unfamiliar input as it is about a familiar one. What evidence supports that confidence?</p>
+        <p>My work on evidential deep learning explores how to quantify uncertainty in a single forward pass. I’ve studied how to use the density of nearby training examples <a class="paper-ref" href="#daedl" title="Uncertainty Estimation by Density Aware Evidential Deep Learning" aria-label="ICML 2024 — Uncertainty Estimation by Density Aware Evidential Deep Learning">[ICML 2024]</a> and how to represent uncertainty with more flexible distributions over class probabilities <a class="paper-ref" href="#f-edl" title="Uncertainty Estimation by Flexible Evidential Deep Learning" aria-label="NeurIPS 2025 — Uncertainty Estimation by Flexible Evidential Deep Learning">[NeurIPS 2025]</a>.</p>
+        <p>More recently, I’ve examined how evidence for competing classes shapes a prediction <a class="paper-ref" href="#modex" title="Courtroom Analogy: New Perspective on Uncertainty-Aware Classification" aria-label="ICML 2026 — Courtroom Analogy: New Perspective on Uncertainty-Aware Classification">[ICML 2026]</a> and how Bayesian inference can separate class prediction from uncertainty due to gaps in a model’s knowledge <a class="paper-ref" href="#bedi" title="Separating Prediction from Epistemic Uncertainty in Evidential Deep Learning" aria-label="ICLR 2027 — Separating Prediction from Epistemic Uncertainty in Evidential Deep Learning">[ICLR 2027]</a>.</p>
+        <p>My current research focuses on <strong>uncertainty quantification for foundation models</strong>.</p>
+      </article>
+      <article data-topic="systems">
+        <h3>Statistical learning for industrial systems</h3>
+        <p>In manufacturing, a change in operating conditions can look like a fault. To detect anomalies in multivariate time series, I model how sensors interact across production stages <a class="paper-ref" href="#multi-graph" title="Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes" aria-label="IEEE TASE 2026 — Knowledge-Assisted Multi-Graph Dependency Learning for Multivariate Time Series Anomaly Detection in Multi-Stage Industrial Processes">[IEEE TASE 2026]</a> and how their readings evolve together over time <a class="paper-ref" href="#gt-pssm" title="GT-PSSM: Unified Probabilistic Framework for Stochastic Dynamics Modeling and Dependency Learning in Multivariate Time Series Anomaly Detection" aria-label="CIKM 2026 — GT-PSSM: Unified Probabilistic Framework for Stochastic Dynamics Modeling and Dependency Learning in Multivariate Time Series Anomaly Detection">[CIKM 2026]</a>.</p>
+        <p>I also study how to learn from scarce or imbalanced labels and how to estimate the effects of interventions, such as changing a process setting. A longer-term goal is to develop foundation models for tabular and time-series data that can support these tasks across industrial settings.</p>
+      </article>
+    </div>
   </section>
 
   <section class="split" id="talks">

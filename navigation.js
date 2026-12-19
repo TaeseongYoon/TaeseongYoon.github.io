@@ -1,3 +1,15 @@
+// Keep the artwork visible if either SVG fails to load or decode.
+const ribbon = document.querySelector('.ribbon img');
+if (ribbon) {
+  function usePng() {
+    const source = ribbon.parentElement.querySelector('source');
+    source.srcset = source.dataset.fallback;
+    ribbon.src = ribbon.dataset.fallback;
+  }
+  if (ribbon.complete && !ribbon.naturalWidth) usePng();
+  else ribbon.addEventListener('error', usePng, {once: true});
+}
+
 // Navigation is expanded and usable when scripting is disabled.
 const nav = document.querySelector('.nav');
 const menu = nav.querySelector('.menu');
